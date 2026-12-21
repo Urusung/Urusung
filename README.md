@@ -9,7 +9,7 @@ I build and operate production mobile apps across content, AI chat, education, a
 - **Multi-App React Native Platform**: Built and maintain 4 production React Native (Expo) apps from scratch in a single `pnpm` + `Turborepo` monorepo with isolated builds, store submissions, and EAS Update OTA channels.
 - **Reliability & Performance Debugging**: Stabilized an Android React Native migration crash rate from `0.92%` (28-day initial transition average) down to `0.12%` (`0.03%` on `5.0.5`), improved 28-day Play rating (`2.20 → 2.63`), and reduced Android clip feed drag first-frame UI draw time to `< 1ms` via a Reanimated UI-thread snap worklet.
 - **Native & End-to-End Ownership**: Flutter (`Provider`, `BLoC`, `Riverpod`, `Shorebird`, `Codemagic`), Swift/Kotlin native modules (`CallKit`, `PushKit`, `PiP`, `WidgetKit`, `CoreBluetooth`, `Platform Channel`), and cross-boundary server/DB root-cause fixes when mobile issues originate upstream.
-- **Deterministic AI Engineering Harness**: Sped up an 11-gate local verification suite (`5` typechecks with concurrency-2 parallel execution and worktree incremental caches) from `73.5s` cold to `15.6s` warm (`~4.8x` faster vs `74.8s` baseline median), paired with blind Cold Read reviews and real-device QA automation.
+- **Automated Pre-Release Checks & AI Workflows**: Sped up local pre-release checks (typechecks, UI rules, and tests across 4 apps) from `73.5s` to `15.6s` with parallel execution and caching, paired with blind Cold Read reviews and real-device QA automation.
 
 ## Featured Public Work
 
