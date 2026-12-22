@@ -6,7 +6,7 @@ I build and operate production mobile apps across content, AI chat, education, a
 
 ## What I Work On
 
-- **Multi-App React Native Platform**: Built and maintain 4 production React Native (Expo) apps from scratch in a single `pnpm` + `Turborepo` monorepo with isolated builds, store submissions, and EAS Update OTA channels.
+- **Multi-App React Native Platform**: Develop and maintain 4 production React Native (Expo) apps in a single `pnpm` + `Turborepo` monorepo with isolated builds, store submissions, and EAS Update OTA channels.
 - **Reliability & Performance Debugging**: Stabilized an Android React Native migration crash rate from `0.92%` (28-day initial transition average) down to `0.12%` (`0.03%` on `5.0.5`), improved 28-day Play rating (`2.20 → 2.63`), and reduced Android clip feed drag first-frame UI draw time to `< 1ms` via a Reanimated UI-thread snap worklet.
 - **Native & End-to-End Ownership**: Flutter (`Provider`, `BLoC`, `Riverpod`, `Shorebird`, `Codemagic`), Swift/Kotlin native modules (`CallKit`, `PushKit`, `PiP`, `WidgetKit`, `CoreBluetooth`, `Platform Channel`), and cross-boundary server/DB root-cause fixes when mobile issues originate upstream.
 - **Automated Pre-Release Checks & AI Workflows**: Sped up local pre-release checks (typechecks, UI rules, and tests across 4 apps) from `73.5s` to `15.6s` with parallel execution and caching, paired with blind Cold Read reviews and real-device QA automation.
